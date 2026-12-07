@@ -104,7 +104,8 @@ const fallbackDescription: INodeTypeDescription = {
   subtitle: '={{$parameter["method"] + ": " + $parameter["url"]}}',
   description:
     "Makes an HTTP request with automatic rate-limit throttling",
-  defaults: { name: "HTTP Request (Throttled)", color: "#FF8500" },
+  iconColor: "orange",
+  defaults: { name: "HTTP Request (Throttled)" },
   inputs: ["main"],
   outputs: ["main"],
   credentials: [
@@ -197,7 +198,8 @@ export class HttpRequestThrottled implements INodeType {
         subtitle: '={{$parameter["method"] + ": " + $parameter["url"]}}',
         description:
           "Makes an HTTP request with automatic rate-limit throttling",
-        defaults: { name: "HTTP Request (Throttled)", color: "#FF8500" },
+        iconColor: "orange",
+        defaults: { name: "HTTP Request (Throttled)" },
         inputs: ["main"],
         outputs: ["main"],
         credentials: v3.description.credentials,
